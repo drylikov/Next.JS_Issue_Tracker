@@ -8,12 +8,44 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
 
-![Screenshot of issues chart](https://user-images.githubusercontent.com/18369201/150700115-a3c3a4aa-ecc1-4866-b5da-a020f608d590.png)
+> Next.js & TypeScript issue tracker visualizing GitHub issue and PR history over time with Prisma and visx.
 
+[https://user-images.githubusercontent.com/18369201/150700115-a3c3a4aa-ecc1-4866-b5da-a020f608d590.png]
+
+## Tech Stack
+
+- **Framework:** Next.js 12 & React 18
+- **Language:** TypeScript (strict mode)
+- **Database & ORM:** MySQL with Prisma 4
+- **Charts:** visx, D3, and date-fns
+- **Styling:** Tailwind CSS
+
+## Getting Started
+
+```bash
+pnpm install
+```
+
+Set the required `DATABASE_URL` environment variable pointing to your MySQL database, then run:
+
+```bash
+pnpm exec prisma generate
+pnpm dev
+```
+
+## Scripts
+
+```bash
+pnpm dev        # Start local development server
+pnpm build      # Generate Prisma Data Proxy client and build for production
+pnpm start      # Start production server
+pnpm lint       # Run Next.js ESLint checks
+pnpm typecheck  # Run TypeScript compiler checks
+```
 
 ## Idea
 
-This project was inspired by https://vscode.rocks/vscode-issue-tracker
+This project was inspired by [VS Code Issue Tracker](https://vscode.rocks/vscode-issue-tracker).
 
 
 ## License
