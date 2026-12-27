@@ -10,7 +10,6 @@
 
 > Next.js & TypeScript issue tracker visualizing GitHub issue and PR history over time with Prisma and visx.
 
-[https://user-images.githubusercontent.com/18369201/150700115-a3c3a4aa-ecc1-4866-b5da-a020f608d590.png]
 
 ## Tech Stack
 
